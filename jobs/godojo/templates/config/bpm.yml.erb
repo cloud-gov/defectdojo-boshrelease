@@ -7,20 +7,6 @@ processes:
     - path: /var/vcap/sys/tmp/godojo
       writable: true
       allow_executions: true
-    - path: /var/vcap/jobs/godojo/django-DefectDojo
-      writable: true
-    - path: /var/vcap/jobs/godojo/django-DefectDojo/dojo
-      writable: true
-    - path: /var/vcap/jobs/godojo/django-DefectDojo/dojo/settings
-      writable: true
-    - path: /var/vcap/jobs/godojo/django-DefectDojo/dojo/templates
-      writable: true
-    - path: /var/vcap/jobs/godojo/django-DefectDojo/dojo/templates/dojo
-      writable: true
-    - path: /var/vcap/jobs/godojo/django-DefectDojo/dojo/user
-      writable: true
-    - path: /var/vcap/jobs/godojo/logs
-      writable: true
     capabilities:
     - SYS_RESOURCE
   - name: celeryworker
@@ -29,25 +15,9 @@ processes:
     - path: /var/vcap/sys/tmp/godojo
       writable: true
       allow_executions: true
-    - path: /var/vcap/jobs/godojo/django-DefectDojo
-      writable: true
-    - path: /var/vcap/jobs/godojo/bin
-      writeable: true
-      allow_executions: true
-    - path: /var/vcap/data/jobs/godojo
-      writeable: true
-      allow_executions: true
   - name: celerybeat
     executable: /var/vcap/jobs/godojo/bin/celerybeat.sh
     additional_volumes:
     - path: /var/vcap/sys/tmp/godojo
       writable: true
-      allow_executions: true
-    - path: /var/vcap/jobs/godojo/django-DefectDojo
-      writable: true
-    - path: /var/vcap/jobs/godojo/bin
-      writeable: true
-      allow_executions: true
-    - path: /var/vcap/data/jobs/godojo
-      writeable: true
       allow_executions: true
