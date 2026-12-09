@@ -13,4 +13,4 @@ source /var/vcap/jobs/godojo/bin/activate
 export PATH=/var/vcap/jobs/godojo/bin:${PATH}
 
 # Startup the Celery beat process
-celery --app dojo beat -l info
+celery --app dojo beat -l info -s /var/vcap/data/godojo/
