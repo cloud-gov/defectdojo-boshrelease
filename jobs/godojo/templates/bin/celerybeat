@@ -13,4 +13,4 @@ source /var/vcap/jobs/godojo/bin/activate
 export PYTHONPATH="/var/vcap/jobs/godojo/django-DefectDojo:/var/vcap/jobs/godojo/bin"
 
 # Startup the Celery beat process
-celery --app dojo beat -l info
+python -m celery --app dojo beat -l info
