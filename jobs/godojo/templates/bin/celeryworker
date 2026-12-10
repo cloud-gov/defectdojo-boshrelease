@@ -5,10 +5,8 @@ set -u # report the usage of uninitialized variables
 
 export GIT_PYTHON_REFRESH=quiet
 
-cd /var/vcap/data/godojo
-
 #use godojo env
 source /var/vcap/jobs/godojo/bin/activate
 
 #start celery workers
-PYTHONPATH=/var/vcap/jobs/godojo/django-DefectDojo celery --app=dojo worker --loglevel "info" --pool "prefork" --concurrency "2"
+PYTHONPATH=/var/vcap/jobs/godojo/django-DefectDojo python -m celery --app=dojo worker --loglevel "info" --pool "prefork" --concurrency "2"
