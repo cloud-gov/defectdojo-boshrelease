@@ -11,7 +11,7 @@ cd /var/vcap/jobs/godojo/defectdojo/django-DefectDojo
 source /var/vcap/jobs/godojo/defectdojo/bin/activate
 source /var/vcap/jobs/godojo/config/dojo.env
 
-export PATH=/var/vcap/jobs/godojo/bin:${PATH}
+export PATH=/var/vcap/jobs/godojo/defectdojo/bin:${PATH}
 
 # Startup webserver using socket
 uwsgi --socket /var/vcap/data/godojo/tmp/dojo.sock --wsgi-file dojo/wsgi.py --buffer-size 6144 -p 2 -T --threads 10
