@@ -6,7 +6,7 @@ set -u # report the usage of uninitialized variables
 export GIT_PYTHON_REFRESH=quiet
 
 #use godojo env
-source /var/vcap/jobs/godojo/bin/activate
+source /var/vcap/jobs/godojo/defectdojo/bin/activate
 
 # Startup the Celery beat process
 PYTHONPATH=/var/vcap/jobs/godojo/defectdojo/django-DefectDojo python -m celery --app dojo beat -l info -s /var/vcap/data/godojo/tmp/dojo.celery.beat.db

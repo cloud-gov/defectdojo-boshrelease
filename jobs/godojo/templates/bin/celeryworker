@@ -8,7 +8,7 @@ export GIT_PYTHON_REFRESH=quiet
 cd /var/vcap/data/godojo/tmp
 
 #use godojo env
-source /var/vcap/jobs/godojo/bin/activate
+source /var/vcap/jobs/godojo/defectdojo/bin/activate
 
 #start celery workers
-PYTHONPATH=/var/vcap/jobs/godojo/django-DefectDojo python -m celery --app=dojo worker --loglevel "info" --pool "prefork" --concurrency "2"
+PYTHONPATH=/var/vcap/jobs/godojo/defectdojo/django-DefectDojo python -m celery --app=dojo worker --loglevel "info" --pool "prefork" --concurrency "2"
