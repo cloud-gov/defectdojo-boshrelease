@@ -9,4 +9,4 @@ export GIT_PYTHON_REFRESH=quiet
 source /var/vcap/jobs/godojo/bin/activate
 
 #start celery workers
-PYTHONPATH=/var/vcap/jobs/godojo/django-DefectDojo python -m celery --app=dojo worker --loglevel "info" --pool "prefork" --concurrency "2"
+PYTHONPATH=/var/vcap/jobs/godojo/django-DefectDojo python -m celery --app=dojo worker --loglevel "info" --pool "prefork" --concurrency "2" -s /var/vcap/data/godojo/tmp/dojo.celery.beat.db
