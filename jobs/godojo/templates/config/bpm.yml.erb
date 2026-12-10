@@ -15,9 +15,13 @@ processes:
     - path: /var/vcap/sys/tmp/godojo
       writable: true
       allow_executions: true
+    - path: /var/vcap/data/godojo
+      writable: true
   - name: celerybeat
     executable: /var/vcap/jobs/godojo/bin/celerybeat.sh
     additional_volumes:
     - path: /var/vcap/sys/tmp/godojo
       writable: true
       allow_executions: true
+    - path: /var/vcap/data/godojo
+      writable: true
