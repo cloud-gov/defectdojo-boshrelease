@@ -10,5 +10,7 @@ cd /var/vcap/data/godojo
 #use godojo env
 source /var/vcap/jobs/godojo/bin/activate
 
+export PYTHONPATH="/var/vcap/jobs/godojo/django-DefectDojo:/var/vcap/jobs/godojo/bin:$PYTHONPATH"
+
 # Startup the Celery beat process
-PYTHONPATH=/var/vcap/jobs/godojo/django-DefectDojo celery --app dojo beat -l info
+celery --app dojo beat -l info
