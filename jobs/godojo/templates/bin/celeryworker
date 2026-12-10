@@ -10,7 +10,5 @@ cd /var/vcap/data/godojo
 #use godojo env
 source /var/vcap/jobs/godojo/bin/activate
 
-export PATH=/var/vcap/jobs/godojo/bin:${PATH}
-
 #start celery workers
 PYTHONPATH=/var/vcap/jobs/godojo/django-DefectDojo celery --app=dojo worker --loglevel "info" --pool "prefork" --concurrency "2"
