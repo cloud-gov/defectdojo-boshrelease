@@ -5,7 +5,7 @@ set -u # report the usage of uninitialized variables
 
 export GIT_PYTHON_REFRESH=quiet
 
-cd /var/vcap/jobs/godojo/django-DefectDojo
+cd /var/vcap/jobs/godojo/defectdojo/django-DefectDojo
 
 #use godojo env
 source /var/vcap/jobs/godojo/bin/activate

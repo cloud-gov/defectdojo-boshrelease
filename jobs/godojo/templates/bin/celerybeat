@@ -9,4 +9,4 @@ export GIT_PYTHON_REFRESH=quiet
 source /var/vcap/jobs/godojo/bin/activate
 
 # Startup the Celery beat process
-PYTHONPATH=/var/vcap/jobs/godojo/django-DefectDojo python -m celery --app dojo beat -l info -s /var/vcap/data/godojo/tmp/dojo.celery.beat.db
+PYTHONPATH=/var/vcap/jobs/godojo/defectdojo/django-DefectDojo python -m celery --app dojo beat -l info -s /var/vcap/data/godojo/tmp/dojo.celery.beat.db
