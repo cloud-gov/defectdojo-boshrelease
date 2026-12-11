@@ -11,4 +11,4 @@ cd /var/vcap/data/godojo/tmp
 source /var/vcap/jobs/godojo/defectdojo/bin/activate
 
 #start celery workers
-PYTHONPATH=/var/vcap/jobs/godojo/defectdojo/django-DefectDojo python -m celery --app=dojo worker --loglevel "info" --pool "prefork" --concurrency "2"
+python -m celery --app=dojo worker --loglevel "info" --pool "prefork" --concurrency "2"
