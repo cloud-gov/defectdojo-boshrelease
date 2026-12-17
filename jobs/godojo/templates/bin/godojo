@@ -5,13 +5,13 @@ set -u # report the usage of uninitialized variables
 
 export GIT_PYTHON_REFRESH=quiet
 
-cd /var/vcap/jobs/godojo/django-DefectDojo
+cd /var/vcap/jobs/godojo/defectdojo/django-DefectDojo
 
 #use godojo env
-source /var/vcap/jobs/godojo/bin/activate
+source /var/vcap/jobs/godojo/defectdojo/bin/activate
 source /var/vcap/jobs/godojo/config/dojo.env
 
-export PATH=/var/vcap/jobs/godojo/bin:${PATH}
+export PATH=/var/vcap/jobs/godojo/defectdojo/bin:${PATH}
 
 # Startup webserver using socket
-uwsgi --socket dojo.sock --wsgi-file dojo/wsgi.py --buffer-size 6144 -p 2 -T --threads 10
+uwsgi --socket /var/vcap/data/godojo/tmp/dojo.sock --wsgi-file dojo/wsgi.py --buffer-size 6144 -p 2 -T --threads 10
