@@ -7,6 +7,8 @@ processes:
     - path: /var/vcap/sys/tmp/godojo
       writable: true
       allow_executions: true
+    - path: /var/vcap/jobs/godojo/defectdojo/django-DefectDojo
+      writable: true
     capabilities:
     - SYS_RESOURCE
   - name: celeryworker
